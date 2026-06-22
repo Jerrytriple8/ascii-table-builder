@@ -1,0 +1,6 @@
+Server	CPU	RAM	Status
+web-01	45%	8GB	Running
+web-02	78%	16GB	Running
+db-01	92%	32GB	Warning
+cache-01	12%	4GB	Running
+worker-01	55%	8GB	Running

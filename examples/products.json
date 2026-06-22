@@ -1,0 +1,7 @@
+[
+  {"product": "Laptop", "price": 999.99, "stock": 45, "category": "Electronics"},
+  {"product": "Keyboard", "price": 79.99, "stock": 230, "category": "Peripherals"},
+  {"product": "Monitor", "price": 349.50, "stock": 67, "category": "Displays"},
+  {"product": "Mouse", "price": 29.99, "stock": 512, "category": "Peripherals"},
+  {"product": "Headphones", "price": 149.00, "stock": 89, "category": "Audio"}
+]
